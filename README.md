@@ -5,7 +5,7 @@
 The **Email Reply Generator** is an intelligent **Chrome Extension** built with **Spring Boot** and powered by **Google Gemini AI**. It automatically generates smart, context-aware email responses to help users reply faster and more professionally — right from their browser.
 
 ---
-
+<img width="1280" height="800" alt="Image" src="https://github.com/user-attachments/assets/f474bfbf-d025-4561-b234-da5cc723bb06" />
 ## 🚀 Features
 
 * ✉️ **AI-Powered Replies:** Generates accurate and context-relevant responses using Gemini API.
